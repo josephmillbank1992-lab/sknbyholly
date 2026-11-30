@@ -35,4 +35,41 @@ Your biggest supporter.</h2><p>I’m Holly. My beauty journey began in 2021, at 
 <section class="visit section-wrap" id="visit"><div><p class="eyebrow">UNICA COLLECTIVE</p><h2>Find Holly in Stirling.</h2><p>Find me at Unica Collective, in the heart of Stirling. A calm, intimate setting where your appointment is all about you.</p><address>Unica Collective<br/>First floor, 2A King Street<br/>Stirling, FK8 1BA</address><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Unica%20Collective%202A%20King%20Street%20Stirling%20FK8%201BA" rel="noopener noreferrer" target="_blank">Get directions <span aria-hidden="true"><svg aria-hidden="true" class="arrow" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"></path></svg></span></a></div><div class="hours"><p class="eyebrow">OPENING HOURS</p><dl><div><dt>Thursday</dt><dd>8am – 8pm</dd></div><div><dt>Friday</dt><dd>8am – 8pm</dd></div><div><dt>Saturday</dt><dd>9am – 6pm</dd></div></dl><p>Other days may be available by enquiry, at no extra cost. Just ask.</p><div class="contact-links"><a href="tel:+447511940227">07511 940227 <span aria-hidden="true"><svg aria-hidden="true" class="arrow" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"></path></svg></span></a><a href="mailto:skn.by.holly@gmail.com">skn.by.holly@gmail.com <span aria-hidden="true"><svg aria-hidden="true" class="arrow" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"></path></svg></span></a></div></div></section>
 <section class="booking section-wrap" id="booking"><p class="eyebrow">LET’S PLAN YOUR VISIT</p><h2>Tell Holly what you have in mind.</h2><p id="booking-message">Online booking is coming soon. For now, message Holly to arrange your appointment or ask a question — there’s no pressure.</p><form class="enquiry-form" hidden="" id="enquiry-form"><div class="enquiry-field"><label for="enquiry-treatment">I’m interested in</label><select id="enquiry-treatment" name="treatment"><option value="I’m not sure yet — I’d like some advice">Not sure? Ask Holly for advice</option></select></div><div class="enquiry-field"><label for="enquiry-day">Preferred day</label><select id="enquiry-day" name="day"><option value="I’m flexible">I’m flexible</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option value="Another day, if available">Another day, if available</option></select></div><div class="enquiry-field full"><label for="enquiry-note">Anything you’d like to ask? <span>(optional)</span></label><textarea id="enquiry-note" maxlength="1200" name="note" placeholder="For example, I’m looking for help choosing my first facial." rows="3"></textarea></div><div class="enquiry-submit"><button class="button" type="submit">Continue to WhatsApp <svg aria-hidden="true" class="arrow" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"></path></svg></button><p>You’ll review and send your message in WhatsApp. This is an enquiry, not a confirmed appointment.</p></div></form><noscript>Please use the direct WhatsApp or phone links below to enquire.</noscript><div class="actions"><a class="button" href="https://wa.me/447511940227" id="primary-booking">Message Holly directly</a><a class="text-link" href="tel:+447511940227">Call 07511 940227 <span aria-hidden="true"><svg aria-hidden="true" class="arrow" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"></path></svg></span></a></div></section>
 </main><footer class="section-wrap"><a class="wordmark" href="#">skn<span>BY HOLLY</span></a><p>Skin. Body. A little time for you.</p><div><a href="https://www.instagram.com/skn.by.holly/" rel="noopener noreferrer" target="_blank">Instagram <svg aria-hidden="true" class="arrow" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"></path></svg></a><a href="mailto:skn.by.holly@gmail.com">Email Holly <svg aria-hidden="true" class="arrow" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"></path></svg></a></div><div class="footer-bottom"><span>© <span id="year">2026</span> Skn By Holly</span><a href="https://thewebsitemill.co.uk/" rel="noopener noreferrer" target="_blank">Website by The Website Mill</a></div></footer>
+<script>
+(() => {
+  const key = "website-analytics-opt-out";
+  let preference;
+  try { preference = localStorage.getItem(key); } catch { return; }
+
+  if (preference !== "true") {
+    window.va = window.va || function () {
+      (window.vaq = window.vaq || []).push(arguments);
+    };
+    const script = document.createElement("script");
+    script.src = "/_vercel/insights/script.js";
+    document.head.appendChild(script);
+  }
+
+  const control = document.createElement("details");
+  control.style.cssText = "margin:1rem;padding:.5rem;font-size:.875rem";
+  const label = document.createElement("summary");
+  label.textContent = "Website analytics";
+  const purpose = document.createElement("p");
+  purpose.textContent = "We use Vercel Web Analytics to count visits and improve this website without analytics cookies.";
+  const button = document.createElement("button");
+  button.type = "button";
+  const optedOut = preference === "true";
+  button.textContent = optedOut ? "Allow website analytics" : "Turn off website analytics";
+  button.addEventListener("click", () => {
+    try {
+      localStorage.setItem(key, String(!optedOut));
+      location.reload();
+    } catch {
+      purpose.textContent = "This browser could not save your analytics preference.";
+    }
+  });
+  control.append(label, purpose, button);
+  (document.querySelector("footer") || document.body).appendChild(control);
+})();
+</script>
 </body></html>
