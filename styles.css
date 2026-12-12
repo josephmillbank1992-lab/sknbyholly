@@ -68,10 +68,10 @@ header nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
 .hero-body-photo img { width: 100%; height: auto; }
 .hero-bottom { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 25px; padding: 25px 0; margin-top: 20px; border-top: 1px solid var(--line); font-size: 10px; letter-spacing: .07em; }
 .hero-bottom a { display: flex; align-items: center; gap: 20px; }
-.body-section { margin-top: 55px; padding-top: 80px; padding-bottom: 85px; background: var(--ink); color: var(--paper); display: grid; grid-template-columns: .65fr 1fr; gap: 8vw; align-items: start; }
-.body-visual { position: relative; max-width: 400px; align-self: center; }
-.body-visual img { width: 100%; height: auto; }
-.image-label { display: block; font-size: 10px; letter-spacing: .1em; padding-top: 14px; }
+.body-section { margin-top: 55px; padding-top: 80px; padding-bottom: 85px; background: var(--ink); color: var(--paper); display: grid; grid-template-columns: 1fr .75fr; gap: 8vw; align-items: center; }
+
+
+
 .body-copy > p:not(.eyebrow) { margin: 25px 0 30px; max-width: 580px; font-size: 15px; color: #ded6cb; }
 .body-copy > .eyebrow { color: #d5c6b1; }
 .offer { background: var(--bone); color: var(--ink); padding: 28px 30px; }
@@ -127,7 +127,6 @@ details > p { font-size: 12px; color: var(--muted); }
 .visit { display: grid; grid-template-columns: 1.1fr .9fr; gap: 10vw; padding-top: 75px; padding-bottom: 85px; border-top: 1px solid var(--line); }
 .visit h2 { margin-bottom: 25px; }
 .visit p:not(.eyebrow) { max-width: 460px; font-size: 15px; color: var(--muted); }
-address { font-size: 16px; font-style: normal; margin: 28px 0 18px; }
 .hours dl { margin-top: 0; }
 .hours dl > div { display: flex; justify-content: space-between; gap: 20px; padding: 15px 0; border-bottom: 1px solid var(--line); }
 .hours dd { margin: 0; white-space: nowrap; }
@@ -212,7 +211,7 @@ footer > div:not(.footer-bottom) { margin-left: auto; display: flex; gap: 25px; 
   .hero-bottom .arrow { width: 12px; height: 12px; }
   .body-section { grid-template-columns: 1fr; padding-block: 55px; margin-top: 35px; gap: 30px; }
   .body-copy { grid-row: 1; }
-  .body-visual { grid-row: 2; max-width: 240px; width: 70%; justify-self: center; }
+
   .body-copy > p:not(.eyebrow) { font-size: 14px; margin-top: 22px; }
   .offer { padding: 23px 20px; }
   .offer-heading .eyebrow { font-size: 9px; }

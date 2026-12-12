@@ -1,6 +1,6 @@
 # Skn By Holly
 
-Responsive, buildless one-page website for Skn By Holly, Stirling. HTML, CSS and vanilla JavaScript; deploy the repository root to Vercel with Framework Preset **Other**, no build command and output directory `.`.
+Responsive, buildless one-page website for Skn By Holly. HTML, CSS and vanilla JavaScript; deploy the repository root to Vercel with Framework Preset **Other**, no build command and output directory `.`.
 
 ## Preview
 
